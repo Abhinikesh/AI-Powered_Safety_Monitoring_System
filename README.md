@@ -2,6 +2,10 @@
 
 A real-time computer vision system for **PPE compliance monitoring** (Hardhats, Safety Vests, Masks) and **restricted hazard zone enforcement** in industrial and construction worksites.
 
+
+live demo :- https://ai-powered-safety-monitoring-system.vercel.app/
+
+
 ---
 
 ## ⚡ Tech Stack
