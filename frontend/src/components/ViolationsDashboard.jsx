@@ -12,7 +12,7 @@ import {
 } from 'recharts'
 import './ViolationsDashboard.css'
 
-const API_URL = 'http://localhost:8000'
+const API_URL = import.meta.env.VITE_API_BASE || 'http://localhost:8000'
 
 // Visual color map for violation categories
 const CHART_COLORS = {

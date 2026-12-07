@@ -28,12 +28,12 @@ data/
 runs/
 results/
 
-# Commit models/ folder but NOT the weight files (they're large binary files)
+# Include only the trained deployment model
 models/*.pt
 models/*.onnx
 models/*.engine
-# Keep the .gitkeep so the folder is tracked
-!models/.gitkeep
+!models/best.pt
+yolov8n.pt
 
 # ── Application Logs & Runtime Snapshots ──────────────────────────────────────
 # Snapshot images are generated at runtime, track the folder but not contents

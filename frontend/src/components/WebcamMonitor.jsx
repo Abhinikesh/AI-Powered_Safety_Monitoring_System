@@ -2,7 +2,7 @@ import { useEffect, useRef, useState, useCallback } from 'react'
 import axios from 'axios'
 import './WebcamMonitor.css'
 
-const API_URL = 'http://localhost:8000'
+const API_URL = import.meta.env.VITE_API_BASE || 'http://localhost:8000'
 const CAPTURE_INTERVAL_MS = 1000
 const ALERT_SOUND_COOLDOWN_MS = 5000
 
