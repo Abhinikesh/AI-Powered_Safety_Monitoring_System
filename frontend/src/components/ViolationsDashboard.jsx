@@ -14,7 +14,6 @@ import './ViolationsDashboard.css'
 
 const API_URL = import.meta.env.VITE_API_BASE || 'http://localhost:8000'
 
-// Visual color map for violation categories
 const CHART_COLORS = {
   'no-helmet': '#ef4444',
   'no-vest': '#f59e0b',
